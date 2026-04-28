@@ -1,0 +1,146 @@
+{
+  "description": "IT行业岗位知识库",
+  "last_updated": "2024-01-01",
+  "jobs": [
+    {
+      "id": "job_001",
+      "title": "Python后端开发工程师",
+      "company": "互联网科技公司A",
+      "salary": "15K-30K",
+      "location": "北京",
+      "category": "后端开发",
+      "requirements": {
+        "skills": ["Python", "Django", "Flask", "MySQL", "Redis", "Docker", "Linux", "API设计", "Git"],
+        "experience": "1-3年",
+        "education": "本科",
+        "description": "负责公司后端服务开发与维护，包括API设计、数据库优化、系统架构等工作"
+      }
+    },
+    {
+      "id": "job_002",
+      "title": "Java开发工程师",
+      "company": "金融科技公司B",
+      "salary": "20K-40K",
+      "location": "上海",
+      "category": "后端开发",
+      "requirements": {
+        "skills": ["Java", "Spring", "SpringBoot", "MySQL", "Kafka", "微服务", "Redis", "Maven", "Git"],
+        "experience": "3-5年",
+        "education": "本科",
+        "description": "金融系统后端开发，负责核心交易系统、风控系统的设计与实现"
+      }
+    },
+    {
+      "id": "job_003",
+      "title": "前端开发工程师",
+      "company": "电商公司C",
+      "salary": "12K-25K",
+      "location": "杭州",
+      "category": "前端开发",
+      "requirements": {
+        "skills": ["JavaScript", "TypeScript", "React", "Vue", "CSS", "HTML5", "Webpack", "Node.js", "Git"],
+        "experience": "1-3年",
+        "education": "本科",
+        "description": "负责电商平台前端开发，包括用户界面实现、性能优化、组件化开发等"
+      }
+    },
+    {
+      "id": "job_004",
+      "title": "AI算法工程师",
+      "company": "AI创业公司D",
+      "salary": "25K-50K",
+      "location": "深圳",
+      "category": "算法",
+      "requirements": {
+        "skills": ["Python", "TensorFlow", "PyTorch", "深度学习", "机器学习", "NLP", "LLM", "算法优化", "大数据处理"],
+        "experience": "2-5年",
+        "education": "硕士",
+        "description": "AI产品研发，包括自然语言处理、图像识别、智能推荐等算法开发"
+      }
+    },
+    {
+      "id": "job_005",
+      "title": "全栈开发工程师",
+      "company": "SaaS公司E",
+      "salary": "18K-35K",
+      "location": "远程",
+      "category": "全栈",
+      "requirements": {
+        "skills": ["JavaScript", "Node.js", "React", "PostgreSQL", "MongoDB", "Docker", "AWS", "TypeScript", "GraphQL"],
+        "experience": "2-4年",
+        "education": "本科",
+        "description": "SaaS产品全栈开发，前后端都能独立完成，具备良好的产品意识"
+      }
+    },
+    {
+      "id": "job_006",
+      "title": "DevOps工程师",
+      "company": "云计算公司F",
+      "salary": "22K-40K",
+      "location": "北京",
+      "category": "运维",
+      "requirements": {
+        "skills": ["Docker", "Kubernetes", "Jenkins", "CI/CD", "Linux", "AWS", "Terraform", "Ansible", "Python"],
+        "experience": "3-5年",
+        "education": "本科",
+        "description": "负责公司DevOps体系建设，包括自动化部署、容器编排、监控告警等"
+      }
+    },
+    {
+      "id": "job_007",
+      "title": "数据工程师",
+      "company": "数据服务公司G",
+      "salary": "18K-35K",
+      "location": "上海",
+      "category": "数据",
+      "requirements": {
+        "skills": ["Python", "SQL", "Spark", "Kafka", "Hadoop", "Airflow", "数据仓库", "ETL", "Hive"],
+        "experience": "2-4年",
+        "education": "本科",
+        "description": "负责数据平台建设，包括数据采集、处理、存储和分析 pipeline 开发"
+      }
+    },
+    {
+      "id": "job_008",
+      "title": "移动端开发工程师",
+      "company": "移动互联网公司H",
+      "salary": "15K-30K",
+      "location": "广州",
+      "category": "移动开发",
+      "requirements": {
+        "skills": ["Flutter", "React Native", "iOS", "Android", "Dart", "JavaScript", "状态管理", "移动端性能优化"],
+        "experience": "1-3年",
+        "education": "本科",
+        "description": "负责移动端应用开发，包括跨平台应用开发、原生模块开发等"
+      }
+    },
+    {
+      "id": "job_009",
+      "title": "测试开发工程师",
+      "company": "软件公司I",
+      "salary": "15K-28K",
+      "location": "成都",
+      "category": "测试",
+      "requirements": {
+        "skills": ["Python", "Selenium", "Appium", "接口测试", "性能测试", "自动化测试", "CI/CD", "Docker"],
+        "experience": "2-4年",
+        "education": "本科",
+        "description": "负责测试工具和平台开发，推进测试自动化，提升测试效率"
+      }
+    },
+    {
+      "id": "job_010",
+      "title": "产品经理",
+      "company": "在线教育公司J",
+      "salary": "18K-35K",
+      "location": "北京",
+      "category": "产品",
+      "requirements": {
+        "skills": ["需求分析", "产品设计", "数据分析", "Axure", "SQL", "用户研究", "项目管理", "沟通协调"],
+        "experience": "3-5年",
+        "education": "本科",
+        "description": "负责产品规划与设计，推动产品迭代，对产品生命周期负责"
+      }
+    }
+  ]
+}
